@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1889 >>
+stream
+BT /F2 10 Tf 0.19 0.30 0.94 rg 1 0 0 1 58 780 Tm (CURRICULUM VITAE / CONTOH) Tj ET
+BT /F2 34 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 730 Tm (Rafi Pratama) Tj ET
+BT /F1 13 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 702 Tm (Calon Full-Stack Web Developer | Mahasiswa Teknik Informatika) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 679 Tm (Jakarta, Indonesia | rafi.pratama@example.com) Tj ET
+0.19 0.30 0.94 RG 1 w 58 656 m 537 656 l S
+BT /F2 14 Tf 0.19 0.30 0.94 rg 1 0 0 1 58 620 Tm (Profil) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 597 Tm (Mahasiswa yang tertarik pada pemrograman, desain web, dan pengelolaan data.) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 580 Tm (Senang membangun aplikasi web untuk membantu menyelesaikan masalah sehari-hari.) Tj ET
+BT /F2 14 Tf 0.19 0.30 0.94 rg 1 0 0 1 58 537 Tm (Pendidikan) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 514 Tm (Universitas Paramadina) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 494 Tm (S1 Teknik Informatika - Mahasiswa aktif) Tj ET
+BT /F2 14 Tf 0.19 0.30 0.94 rg 1 0 0 1 58 451 Tm (Proyek pilihan) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 428 Tm (Sistem Informasi Bank Sampah) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 409 Tm (Aplikasi pencatatan setoran, riwayat transaksi, dan saldo nasabah.) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 369 Tm (Website Jualan Sepeda) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 350 Tm (Katalog produk sepeda responsif dengan spesifikasi dan harga.) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 310 Tm (Web Crawling dengan Node.js) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 291 Tm (Eksperimen ekstraksi data dari halaman publik yang mengizinkan crawling.) Tj ET
+BT /F2 14 Tf 0.19 0.30 0.94 rg 1 0 0 1 58 245 Tm (Keahlian & alat) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 1 0 0 1 58 222 Tm (PHP, Node.js, SQL/MySQL, HTML, CSS, JavaScript, VS Code, Git, Figma) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2337
+%%EOF
