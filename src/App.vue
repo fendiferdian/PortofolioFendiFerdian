@@ -225,7 +225,7 @@ function onDialogClose() {
             <span class="text-brand">02</span><span class="h-px w-6 bg-line" /><span class="text-muted">Proyek</span>
           </div>
           <h2 :class="sectionTitle">Proyek pilihan<span class="text-brand">.</span></h2>
-          <p class="mt-4 text-base leading-relaxed text-muted">Tiga contoh proyek dari proses belajar saya, mulai dari aplikasi web hingga pengolahan data.</p>
+          <p class="mt-4 text-base leading-relaxed text-muted">Dua contoh proyek dari proses belajar saya, mulai dari aplikasi web hingga pengolahan data.</p>
           <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             <article
               v-for="(item, i) in projects"
