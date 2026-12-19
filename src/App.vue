@@ -19,23 +19,25 @@ const nav = [
 ]
 const skills = ['PHP', 'Node.js', 'SQL/MySQL', 'HTML', 'CSS', 'JavaScript', 'Vue.js', 'VS Code', 'Git']
 const socials = [
-  { name: 'GitHub', icon: 'github', href: 'https://github.com/' },
-  { name: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/' },
+  { name: 'GitHub', icon: 'github', href: 'https://github.com/fendiferdian' },
+  { name: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/in/fendi-ferdian-271466276?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
 ]
 const contacts = [
   { label: 'Email', icon: 'mail', detail: email, href: `mailto:${email}` },
-  { label: 'GitHub', icon: 'github', detail: 'github.com/fendiferdian', href: 'https://github.com/' },
-  { label: 'LinkedIn', icon: 'linkedin', detail: 'linkedin.com/in/username', href: 'https://www.linkedin.com/' },
+  { label: 'GitHub', icon: 'github', detail: 'github.com/fendiferdian', href: 'https://github.com/fendiferdian' },
+  { label: 'LinkedIn', icon: 'linkedin', detail: 'linkedin.com/in/Fendi Ferdian', href: 'https://www.linkedin.com/in/fendi-ferdian-271466276?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
 ]
 const projects = [
   {
     title: 'Sistem Informasi Bank Sampah',
+    image: 'banksampah.png',
     description: 'Aplikasi web untuk mencatat setoran sampah, mengelola data nasabah, dan memantau saldo tabungan.',
     detail: 'Sistem ini menyatukan tugas harian pengelola bank sampah dalam satu dashboard. Petugas dapat mencatat berat setoran per jenis sampah dan melihat riwayat transaksi serta saldo setiap nasabah.',
     tags: ['PHP', 'MySQL', 'CSS'],
   },
   {
     title: 'Website Kontak Tala',
+    image: 'kontaktala.png',
     description: 'Aplikasi web untuk mencatat data pelanggan, data lead, transaksi, pengiriman, complain dan quatation',
     detail: 'Sistem ini membantu untuk pendataan yang dilakukan oleh admin sales dan sales dalam satu dashboard agar data lebih rapih',
     tags: ['HTML', 'CSS', 'JavaScript'],
@@ -231,7 +233,8 @@ function onDialogClose() {
               class="group flex min-w-0 flex-col overflow-hidden rounded-[14px] border border-line bg-panel transition-[transform,border-color,box-shadow] hover:-translate-y-1 hover:border-brand/50 hover:shadow-[0_12px_28px_-18px_#304def65]"
             >
               <div class="relative aspect-[1.84] overflow-hidden border-b border-line">
-                <ProjectArt :index="i" />
+                <img v-if="item.image" :src="`${base}${item.image}`" :alt="`Tampilan ${item.title}`" loading="lazy" class="size-full object-cover object-top" />
+                  <ProjectArt v-else :index="i" />
                 <span class="absolute top-3 left-3 rounded border border-[#d5dcef] bg-white px-2 py-1 font-mono text-xs text-[#394467]">0{{ i + 1 }}</span>
               </div>
               <div class="flex flex-1 flex-col p-5">
@@ -295,7 +298,8 @@ function onDialogClose() {
     >
       <template v-if="project">
         <div class="relative aspect-[1.84] border-b border-line">
-          <ProjectArt :index="selected" />
+          <img v-if="project.image" :src="`${base}${project.image}`" :alt="`Tampilan ${project.title}`" class="size-full object-cover object-top" />
+            <ProjectArt v-else :index="selected" />
           <button
             type="button"
             aria-label="Tutup detail proyek"
